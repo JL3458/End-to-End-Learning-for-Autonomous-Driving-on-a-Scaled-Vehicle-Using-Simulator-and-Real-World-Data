@@ -1,0 +1,22 @@
+import time
+import torch
+import cv2
+import mss
+import numpy as np
+from torchvision import transforms
+from PIL import Image
+import vgamepad as vg
+
+# Import your trained model architecture
+from Training import ACENet
+
+def run_autonomous_mode():
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+
+if __name__ == "__main__":
+    try:
+        run_autonomous_mode()
+    except KeyboardInterrupt:
+        print("\n[INFO] Autonomous Control Loop Terminated Safely.")
